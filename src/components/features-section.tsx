@@ -1,5 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Bot, BrainCircuit, Network, Rocket, Telescope } from 'lucide-react';
+import { Bot, BrainCircuit, Network, Rocket, Telescope, TrendingUp } from 'lucide-react';
 
 const features = [
   {
@@ -31,6 +31,12 @@ const features = [
     title: 'Predictive and Prognostic Capabilities',
     description:
       'Beyond diagnosis, some AI models can predict disease progression, allowing doctors to create personalized treatment plans and proactive strategies to prevent vision loss.',
+  },
+  {
+    icon: <TrendingUp className="h-8 w-8 text-primary" />,
+    title: 'Continuous Advancements',
+    description:
+      'The field of AI is constantly evolving. Models are continuously updated with new data and algorithms, improving their accuracy and expanding their capabilities to diagnose a wider range of conditions.',
   },
 ];
 
