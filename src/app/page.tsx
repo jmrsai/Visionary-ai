@@ -5,16 +5,30 @@ import { Eye, ShieldAlert } from 'lucide-react';
 export default function Home() {
   return (
     <div className="flex flex-col min-h-dvh bg-background font-body text-foreground">
-      <header className="container mx-auto w-full max-w-4xl px-4 py-6">
-        <div className="flex items-center gap-3">
-          <Eye className="h-8 w-8 text-primary" />
-          <h1 className="text-3xl font-bold font-headline text-primary">
-            Visionary
-          </h1>
+      <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+        <div className="container flex h-14 max-w-screen-2xl items-center">
+          <div className="flex items-center gap-3">
+            <Eye className="h-8 w-8 text-primary" />
+            <h1 className="text-2xl font-bold font-headline text-primary">
+              Visionary
+            </h1>
+          </div>
         </div>
       </header>
 
       <main className="flex-grow w-full">
+        <section className="relative w-full py-12 md:py-24 lg:py-32 xl:py-48 bg-background">
+          <div className="container mx-auto text-center px-4 md:px-6">
+            <div className="space-y-4">
+              <h1 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl lg:text-6xl/none font-headline">
+                AI-Powered Eye Health Analysis
+              </h1>
+              <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl">
+                Describe your symptoms, upload any relevant documents, and our AI will provide a preliminary analysis.
+              </p>
+            </div>
+          </div>
+        </section>
         <VisionaryClient />
         <FeaturesSection />
       </main>

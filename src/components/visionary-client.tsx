@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect, useRef, useActionState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
+import { useActionState } from 'react';
 import { useFormStatus } from 'react-dom';
 import { getDiagnosis, type DiagnosisState } from '@/app/actions';
 import { Button } from '@/components/ui/button';
@@ -91,17 +92,8 @@ export function VisionaryClient() {
   const { pending } = useFormStatus();
 
   return (
-    <div className="container mx-auto max-w-4xl px-4 py-8">
-      <div className="text-center mb-12">
-        <h2 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-          Understand Your Eye Health
-        </h2>
-        <p className="mt-4 text-lg text-muted-foreground">
-          Describe your symptoms, upload any relevant documents, and our AI will provide a preliminary analysis.
-        </p>
-      </div>
-
-      <Card className="w-full transition-all duration-500 ease-in-out">
+    <div className="container mx-auto max-w-4xl px-4 pb-12 -mt-32 relative z-10">
+      <Card className="w-full transition-all duration-500 ease-in-out shadow-2xl">
         <form action={formAction} ref={formRef}>
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-2xl">
