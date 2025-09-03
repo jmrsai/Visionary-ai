@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from 'react';
-import { useFormState, useFormStatus } from 'react-dom';
+import React, { useState, useEffect, useRef, useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { getDiagnosis, type DiagnosisState } from '@/app/actions';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
@@ -37,7 +37,7 @@ function SubmitButton() {
 }
 
 export function VisionaryClient() {
-  const [state, formAction] = useFormState(getDiagnosis, initialState);
+  const [state, formAction] = useActionState(getDiagnosis, initialState);
   const { toast } = useToast();
   const [documentDataUri, setDocumentDataUri] = useState('');
   const [fileName, setFileName] = useState('');
