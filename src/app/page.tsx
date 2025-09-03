@@ -1,4 +1,5 @@
 import { VisionaryClient } from '@/components/visionary-client';
+import { FeaturesSection } from '@/components/features-section';
 import { Eye, ShieldAlert } from 'lucide-react';
 
 export default function Home() {
@@ -15,10 +16,11 @@ export default function Home() {
 
       <main className="flex-grow w-full">
         <VisionaryClient />
+        <FeaturesSection />
       </main>
 
       <footer className="container mx-auto w-full max-w-4xl px-4 py-8 text-center text-muted-foreground text-xs">
-        <div className="flex items-start justify-center gap-2 rounded-lg border border-dashed border-amber-500/50 bg-amber-500/5 p-4 text-amber-700 dark:text-amber-400">
+        <div className="flex items-start justify-center gap-2 rounded-lg border border-dashed border-amber-500/50 bg-amber-500/ p-4 text-amber-700 dark:text-amber-400">
           <ShieldAlert className="h-4 w-4 mt-0.5 flex-shrink-0" />
           <p className="text-left">
             Disclaimer: Visionary is an AI-powered tool for preliminary analysis and is not a substitute for professional medical advice. Always consult a qualified healthcare provider for any health concerns.
